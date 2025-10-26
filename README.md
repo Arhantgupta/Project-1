@@ -1,11 +1,13 @@
 # Project-1
 Rock Paper Scissors Game
-#include <stdio.h>
-#include <stdlib.h>
-#include <time.h>
 
-int main()
-{
+    
+    #include <stdio.h>
+    #include <stdlib.h>
+    #include <time.h>
+
+    int main()
+    {
     int Userchoice, Computerchoice;
     char playagain;
     printf("--- Rock Paper Scissors Game ---\n");
